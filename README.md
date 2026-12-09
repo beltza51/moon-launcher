@@ -1,2 +1,3 @@
-# moon-launcher
-Moon Launcher - Minimal single-page Android app
+# Moon Launcher
+
+Minimal single-page Android app displaying **Moon Launcher**.
